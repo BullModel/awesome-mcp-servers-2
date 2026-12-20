@@ -552,6 +552,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[xctools](https://github.com/nzrsky/xctools-mcp-server)** - 🍎 MCP server for Xcode's xctrace, xcrun, xcodebuild.
 - **[YouTube](https://github.com/anaisbetts/mcp-youtube)** - Fetch YouTube subtitles
 - **[Yuga Planner](https://github.com/blackopsrepl/yuga-planner)** - AI Task schedule planning with LLamaIndex and Timefold: breaks down a task description and schedules it around an existing calendar
+- **[BullModel MCP](https://github.com/BullModel/bullmodel-mcp)** - Zero-key stdio MCP server to compare real-time token pricing, cache rates, and throughput across 240 models (DeepSeek, Claude, GPT, Gemini), simulate $1 budgets, and generate client setup configs.
 
 ## Clients
 
